@@ -182,3 +182,22 @@
 2025-11-30 18:48:37.926 -03:00 [DBG] Starting: Processing notification exit
 2025-11-30 18:48:37.927 -03:00 [DBG] Starting: Routing Notification exit
 2025-11-30 18:48:37.927 -03:00 [VRB] Converting params for Notification exit to OmniSharp.Extensions.LanguageServer.Protocol.Models.ExitParams
+2025-11-30 18:54:37.864 -03:00 [INF] This only goes file...
+2025-11-30 18:54:38.368 -03:00 [INF] Foo
+2025-11-30 18:54:38.406 -03:00 [DBG] Finding descriptors for initialize
+2025-11-30 18:54:38.568 -03:00 [DBG] Queueing "Serial":initialize:0 request for processing
+2025-11-30 18:54:38.588 -03:00 [DBG] Starting: Processing request initialize 0
+2025-11-30 18:54:38.589 -03:00 [DBG] Starting: Routing Request (0) initialize
+2025-11-30 18:54:38.592 -03:00 [VRB] Converting params for Request (0) initialize to OmniSharp.Extensions.LanguageServer.Protocol.Models.InternalInitializeParams
+2025-11-30 18:54:38.592 -03:00 [VRB] Converting params for Notification initialize to OmniSharp.Extensions.LanguageServer.Protocol.Models.InternalInitializeParams
+2025-11-30 18:54:39.001 -03:00 [VRB] Response value was OmniSharp.Extensions.LanguageServer.Protocol.Models.InitializeResult
+2025-11-30 18:54:39.012 -03:00 [DBG] Finished: Routing Request (0) initialize in 422ms
+2025-11-30 18:54:39.013 -03:00 [DBG] Finished: Processing request initialize 0 in 423ms
+2025-11-30 18:54:47.460 -03:00 [DBG] Finding descriptors for initialized
+2025-11-30 18:54:47.468 -03:00 [DBG] Queueing "Serial":initialized request for processing
+2025-11-30 18:54:47.482 -03:00 [DBG] Starting: Processing notification initialized
+2025-11-30 18:54:47.484 -03:00 [DBG] Starting: Routing Notification initialized
+2025-11-30 18:54:47.486 -03:00 [VRB] Converting params for Notification initialized to OmniSharp.Extensions.LanguageServer.Protocol.Models.InitializedParams
+2025-11-30 18:54:48.155 -03:00 [WRN] No ConfigurationItems have been defined, configuration won't surface any configuration from the client!
+2025-11-30 18:54:48.291 -03:00 [DBG] Finished: Routing Notification initialized in 805ms
+2025-11-30 18:54:48.292 -03:00 [DBG] Finished: Processing notification initialized in 809ms
